@@ -88,12 +88,25 @@ Model Context Protocol servers that expose the API to agents.
 
 - [arkose-labs](https://apis.io/servers/arkose-labs/arkose-labs/)
 
-#### JSON Schema (2)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Arkose Labs Agentic Access](https://apis.io/agentic-access/arkose-labs/arkose-labs-agentic-access/)
+
+#### JSON Schema (3)
 
 The data models the API reads and writes.
 
+- [EdgeRequest](https://apis.io/schemas/arkose-labs/arkose-labs-edge-request/)
 - [Arkose Labs Verify Request](https://apis.io/schemas/arkose-labs/arkose-labs-verify-request/)
 - [Arkose Labs Verify Response](https://apis.io/schemas/arkose-labs/arkose-labs-verify-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Arkose Labs Context](https://apis.io/jsonld/arkose-labs/arkose-labs-context/)
 
 #### Collections (3)
 
@@ -103,18 +116,19 @@ Postman and Open Collection request collections.
 - [Arkose Labs Edge Schema API](https://apis.io/collections/arkose-labs/open-arkose-labs-schema-api/)
 - [Arkose Labs Edge Verify API](https://apis.io/collections/arkose-labs/open-arkose-labs-verify-api/)
 
-#### Overlays (1)
+#### Governance rules (1)
 
-OpenAPI overlays, including conversational phrasing for each operation.
+Spectral rulesets for the provider's contracts.
 
-- [Arkose Labs Verify Overlay](https://apis.io/overlays/arkose-labs/arkose-labs-verify-overlay/)
+- [Arkose Labs API Rules](https://apis.io/rules/arkose-labs/arkose-labs-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Arkose Labs Authentication](https://apis.io/security/arkose-labs/arkose-labs-authentication/)
 - [Arkose Labs Domain Security](https://apis.io/security/arkose-labs/arkose-labs-domain-security/)
+- [Arkose Labs Trust Center](https://apis.io/security/arkose-labs/arkose-labs-trust-center/)
 - [Arkose Labs Vulnerability Disclosure](https://apis.io/security/arkose-labs/arkose-labs-vulnerability-disclosure/)
 
 ## Where to find this API
@@ -128,24 +142,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://www.arkoselabs.com/support/)
 - [Blog](https://www.arkoselabs.com/blog/)
 - [Security](https://hackerone.com/arkose_labs)
+- [Compliance](https://www.arkoselabs.com/compliance)
 - [Terms of service](https://www.arkoselabs.com/terms-of-use/)
 - [Privacy policy](https://www.arkoselabs.com/privacy-policy/)
+- [GitHub](https://github.com/ArkoseLabs)
 - [Status](https://status.arkoselabs.com)
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 12.2 |
-| Contract governance | 4.5 |
-| Operational transparency | 30.3 |
-| Developer ergonomics | 38.1 |
-| Access clarity | 21.1 |
+| Contract quality | 13.8 |
+| Contract governance | 18.2 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 57.1 |
+| Access clarity | 31.9 |
 
-**Agent readiness 16.2** — agent-aware
+**Agent readiness 17.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,6 +184,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
