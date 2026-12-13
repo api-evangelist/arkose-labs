@@ -116,6 +116,12 @@ Postman and Open Collection request collections.
 - [Arkose Labs Edge Schema API](https://apis.io/collections/arkose-labs/open-arkose-labs-schema-api/)
 - [Arkose Labs Edge Verify API](https://apis.io/collections/arkose-labs/open-arkose-labs-verify-api/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Arkose Labs Verify Overlay](https://apis.io/overlays/arkose-labs/arkose-labs-verify-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
